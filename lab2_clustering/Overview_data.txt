@@ -1,0 +1,5 @@
+MIT-BIH Heartbeat (CSV)
+- วาง mitbih_train.csv และ mitbih_test.csv ในโฟลเดอร์ MITBIH-Dataset/
+- 1 แถว = 1 จังหวะหัวใจ: 187 ค่าสัญญาณ (normalize 0-1, เติม 0 ท้าย) + label
+- train 87,554 แถว, test 21,892 แถว
+- label: 0=N (ปกติ), 1=S (supraventricular), 2=V (ventricular), 3=F (fusion), 4=Q (unknown)
